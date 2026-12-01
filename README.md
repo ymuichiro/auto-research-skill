@@ -62,7 +62,7 @@ Auto Research Digest is a public research publication about adopting, evaluating
 ## 開発コマンド
 
 ```bash
-pnpm install
+pnpm install --frozen-lockfile
 pnpm new:article --date YYYY-MM-DD --slug topic-slug
 pnpm build
 pnpm validate
@@ -87,6 +87,40 @@ pnpm verify:disclosures   # 新しい画面の目次・出典・関連記事
 
 `test:design` / `test:motion` / `test:navigation` などの従来のコマンドは新しい共通テストへ接続しています。新UIの検証結果は `output/spatial-site/` に保存されます。スマートフォン幅のブラウザーエミュレーションは実機の検証とは区別してください。`test:authoring` は出力を再生成するため、上記のブラウザーテストと同時に実行しないでください。
 
+## ローカル検証と公開
+
+PR を出す前は、Node.js 22 と `package.json` に記載された pnpm で以下を順に実行します。PR には `git rev-parse HEAD` の値、実行したコマンドと結果、未実施の項目を記録してください。
+
+```bash
+pnpm install --frozen-lockfile
+pnpm exec playwright install chromium webkit
+export SITE_URL=https://research.notelligent.app/
+pnpm build
+pnpm validate
+node scripts/test-indexability.mjs
+pnpm test:authoring
+pnpm test:spatial
+pnpm test:timeline-preview
+pnpm test:navigation-drawer
+pnpm test:illustrations
+pnpm test:topics-evidence
+pnpm test:chapter-scroll
+pnpm test:spatial:accessibility
+pnpm test:spatial:quality
+pnpm verify:disclosures
+git diff --check
+```
+
+### 公開時の GitHub Actions
+
+`Deploy Site` は公開時に手動で実行します。公開する `main` のコミットをチェックアウトし、そのコミットで上の検証を通したうえで実行します。
+
+```bash
+gh workflow run deploy.yml --ref main -f source_sha="$(git rev-parse HEAD)"
+```
+
+ワークフローは `gh-pages` へ反映し、公開先とビルド内容の一致を検証します。
+
 ## Codex ルール
 
 - `codex/rules/weekly-digest.rules`
@@ -107,15 +141,15 @@ pnpm verify:disclosures   # 新しい画面の目次・出典・関連記事
 
 1. 一次情報を収集し、公開根拠を確定する
 2. `meta.json`、`body.ja.html`、`body.en.html` を更新する
-3. `pnpm build` と `pnpm validate` を通す
-4. GitHub に push し、Actions で `gh-pages` を更新して [https://research.notelligent.app/](https://research.notelligent.app/) へ反映する
+3. [ローカル検証](#ローカル検証と公開)の結果を記録する
+4. 公開する変更を `main` に反映し、[公開ワークフロー](#公開時の-github-actions)を実行する
 
 ## Custom Domain Cutover
 
 1. 前日までに `research.notelligent.app` の DNS TTL を短縮する
 2. GitHub Pages の custom domain を `research.notelligent.app` に設定する
 3. DNS に `research.notelligent.app CNAME ymuichiro.github.io` を反映する
-4. `main` へ反映して deploy を流し、`gh-pages` 上の `CNAME` と SEO 系生成物を新ドメインに揃える
+4. [公開ワークフロー](#公開時の-github-actions)で `main` の検証済みコミットを公開し、`gh-pages` の `CNAME` と SEO 系生成物を新ドメインに揃える
 5. GitHub Pages の証明書発行後に `Enforce HTTPS` を有効化する
 6. `https://research.notelligent.app/`、`/en/`、`/page/2/`（生成される場合）、代表記事、`/sitemap.xml`、`/robots.txt`、`/feed.xml`、`/en/feed.xml`、`/site.webmanifest` を確認する
 

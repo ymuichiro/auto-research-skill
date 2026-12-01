@@ -1,9 +1,12 @@
 name: Deploy Site
 
 on:
-  push:
-    branches:
-      - main
+  workflow_dispatch:
+    inputs:
+      source_sha:
+        description: Full SHA of the locally verified commit on main
+        required: true
+        type: string
 
 permissions:
   contents: write
@@ -18,6 +21,15 @@ jobs:
     env:
       SITE_URL: https://research.notelligent.app/
     steps:
+      - name: Confirm the selected main commit
+        env:
+          EXPECTED_SHA: ${{ inputs.source_sha }}
+        run: |
+          if [[ "$GITHUB_REF" != refs/heads/main || "$GITHUB_SHA" != "$EXPECTED_SHA" ]]; then
+            echo "::error::Select main and confirm the full SHA of its locally verified commit."
+            exit 1
+          fi
+
       - name: Checkout
         uses: actions/checkout@v6
         with:

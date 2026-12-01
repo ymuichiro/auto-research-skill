@@ -40,7 +40,7 @@ When updating an existing article, also read that article's `meta.json`, `body.j
    - `body.en.html`
 10. Before publishing a new article, create and register its own generated illustration. For a substantial rewrite, check that the existing illustration still expresses the thesis and regenerate it if the meaning changed. Read [Illustration workflow](references/illustrations.md) for generation, file registration, and checks. A new category also needs its own separate generated image.
 11. Run `pnpm build`, `pnpm verify:illustrations`, and the image/browser checks described in the illustration workflow. A draft may omit an image; a published article may not.
-12. If the user wants the change published, commit, push, watch GitHub Actions, and verify the public page and its image assets.
+12. If the user wants the change published, follow the [publish workflow](references/workflow.md#6-publish-workflow) to verify the source locally, deploy it through GitHub Actions, and verify the public page and its image assets.
 
 ## Weekly Publishing Rules
 

@@ -62,5 +62,5 @@ Chromiumの代表記事では、初期表示の累積レイアウトシフトは
 ## 公開時の確認
 
 ローカルのビルド、ページ検証、ChromiumとWebKitでの読書フローテスト、記事執筆プレビュー、`git diff --check`を公開前に実行する。
-mainへの反映後はDeploy Siteワークフローが`pnpm verify:public`を実行し、公開生成物との一致を確認する。
+`main` へ反映した検証済みコミットを [Deploy Site ワークフローの手動実行](../README.md#公開時の-github-actions)で公開する。ワークフローの `pnpm verify:public` が公開生成物との一致を確認する。
 スマートフォン実機でのタッチ操作と描画負荷は、その環境で別途確認する。

@@ -142,9 +142,9 @@ If the user wants publication:
 1. `git status --short`
 2. `git add ...`
 3. `git commit -m "..."` with a clear summary
-4. Push the intended branch and follow the repository's approved PR/merge/deployment workflow; do not assume the active checkout should push directly to `main`.
-5. `gh run list -R ymuichiro/auto-research-skill -L 5`
-6. `gh run watch -R ymuichiro/auto-research-skill <run-id> --exit-status`
+4. Run the [local verification suite](../../../../README.md#ローカル検証と公開) and record the exact SHA and results.
+5. Push the intended branch and follow the repository's approved PR and merge workflow.
+6. Verify the commit on `main`, then dispatch `Deploy Site` with its SHA. Follow that run through completion.
 7. Read the configured production URL from `scripts/lib/site-config.mjs`, verify the public article and its registered illustration assets, and run `pnpm verify:public -- --base-url <configured-production-URL>`. Keep local-preview checks separate from production verification.
 
 ## 7. Quality bar
