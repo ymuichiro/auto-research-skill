@@ -4,13 +4,14 @@
     {
       "kind": "article",
       "id": "2027-01-01-happy-new-year-2026-in-review",
-      "title": "あけましておめでとうございます。AIに仕事を任せた2026年を振り返る",
-      "teaser": "「やっぱり別の日に」。AIの声が止まったとき、予約の変更も止まったでしょうか。",
-      "scene": "A New Year calendar and a magnifying glass over the final task card.",
-      "prompt": "Landscape 3:2 editorial still life, soft matte white and pale cyan, muted mint, ice-white seamless backdrop, delicate shadows, finely crafted shallow isometric 3D paper sculpture. A year in review for a Japanese AI journal. A desk calendar on the left with a page curling forward, a trail of three paper task cards leading out across the tabletop, the last card under a large clear mint-rimmed magnifying glass showing a single teal checkmark. Behind the calendar a small warm coral rising sun disk for Japanese New Year. Crisp silhouettes, balanced close grouping, generous safe margins. No text, letters, numbers, logos, robots or people.",
+      "title": "あけましておめでとうございます。31本の記事で振り返る2026年のAI",
+      "teaser": "春に追ったのはエージェントの性能。秋にはスマホのメモから研究室の実験まで、本誌の関心が広がりました。",
+      "scene": "A New Year calendar unfolds into a film strip, a chart, a phone, a shopping bag and a laboratory flask, showing the range of the 2026 archive.",
+      "prompt": "A single landscape 3:2 paper-cut sculptural editorial illustration for a Japanese New Year journal's 2026 retrospective about the breadth of AI. A small open white ring-bound desk calendar at center unfolding like a pop-up book into a wide fan of beautifully crafted different scenes, all connected by one folded paper surface. On left a curling strip of film with frames containing the same tiny mountain landscape and a rectangular presentation slide with mint bars. At center the calendar with a small coral rising sun disk, snow capped Mount Fuji and a tiny traditional stylized pine. On right a tilted mint smartphone, a small paper shopping bag and an elegant glass laboratory flask with translucent pale aqua liquid. Generous safe margins, harmonious single composition with each object clearly legible at thumbnail size, softly lit studio white seamless background. Refined white matte paper texture, pale cyan, muted mint, just a little warm coral for the sun. Shallow isometric 3D with soft realistic shadows. No letters, words, numbers, logos, robots, people, checkmarks or labels.",
       "sourceFile": "artwork-original.png",
-      "sha256": "b95a532da42853255ab0c7ec7d9c1bcb9c3d7deff1ca3013c146d849c1c2b931",
-      "file": "article/2027-01-01-happy-new-year-2026-in-review.webp"
+      "sha256": "068c259dffbcc51c92816d4bc797a7622377adcb85ab36ef5a2e1d7078ef5abf",
+      "file": "article/2027-01-01-happy-new-year-2026-in-review.webp",
+      "revision": "Regenerated for the full-year overview, replacing the magnifying glass and task cards with a panorama of subjects covered in 2026."
     },
     {
       "kind": "article",
