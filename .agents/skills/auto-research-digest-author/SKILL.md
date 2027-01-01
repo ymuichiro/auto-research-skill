@@ -64,24 +64,30 @@ When updating an existing article, also read that article's `meta.json`, `body.j
 - Remain independent of vendor interests and evidence-led. Neutrality does not mean removing the article's conclusion.
 - Distinguish clearly between verified fact, observed pattern, inference, recommendation, and unresolved question.
 - State the article's thesis as the author's traceable interpretation of the evidence. Do not limit the article to claims that one source states verbatim.
-- Build each major claim as a chain: verified fact or case, relevant comparison, interpretation, practical implication, and limit. Not every paragraph needs all five parts, but the chain must be visible before the topic changes.
+- Trace each major claim from a verified fact or case through the comparison or mechanism that supports the interpretation. Explain the practical implications and any limits that affect the decision.
 - Compare and synthesize the strongest sources. Do not list sources, vendors, or features merely because they are in the research inventory.
-- Prefer a sourced implementation, measured case, named product behavior, or paper result over a generic use case. When a hypothetical operating scenario is useful, label it as a scenario and state exactly what it illustrates; never present it as deployed evidence.
+- Prefer a sourced implementation, measured case, named product behavior, or paper result over a generic use case.
 - Keep causal and operational details that explain why systems differ, even for business readers. Remove only details that do not affect the decision or argument.
-- Give each section one job in the argument. Its opening must receive a question or claim from the preceding section, and its ending must change what the reader can conclude.
-- Remove defensive author-facing caveats that anticipate unlikely objections or repeat an already-labeled hypothetical example. Explain what the evidence measures and the conditions relevant to the reader's decision directly; retain distinctions between actual results and proposed scenarios.
-- Apply the same test to figure captions. Identify what the figure shows, and do not repeat a disclaimer already established in the surrounding text.
+- Give each section one job in the argument and connect it to the preceding question or claim.
 - Remove tangential products, examples, or sudden topic changes when they do not develop the central question. Keep the concrete comparisons, mechanisms, evidence, and limitations needed to support the conclusion.
-- Apply `write-concrete-coherent-prose` before the final language cleanup. Reject undefined umbrella nouns, floating sentences, generic claims that fit any technology, and examples that prove nothing.
-- Keep Japanese and English versions aligned in meaning and confidence level.
 - In Japanese copy, prefer natural Japanese for general concepts and workflow terms. Keep English only when it is the product name, paper title, protocol name, API name, or another identifier that would become less clear if translated.
 - Before finalizing Japanese copy, do one cleanup pass specifically for language mixing. Replace avoidable English nouns and adjective phrases such as workflow, control surface, progress, deliverable, or chat-only when clear Japanese equivalents exist.
 - If an English technical term is important and likely familiar in the source material, either translate it into Japanese or use a brief first-use pairing such as `日本語（English term）`, then stay consistent.
-- For retrospective or backfilled articles, write as if the piece were published on that article date. Avoid wording that exposes hindsight or backfill status, such as "その時点では", "at the time", or "viewed from".
+- Write from the perspective of the article date. In backfilled articles, avoid hindsight and phrasing that reveals a later writing date.
 - Do not expose internal workflow language such as "配信契約", internal audience notes, or repo-only operating details on public pages.
 - Do not introduce audience-label wording such as "経営層向け", "エグゼクティブ", or "executive" into public pages unless the user explicitly asks for it.
 - For layout and styling, rely on the shared template and shared CSS. Do not add page-specific CSS for ordinary article additions.
 - New article content should inherit the shared design system automatically. Only add new shared semantic blocks when the existing classes are not enough.
+
+## Revision in Both Languages
+
+Apply `write-concrete-coherent-prose` before the final language cleanup. Read each edition independently, including headings, summaries, and captions, then check that the claims and confidence levels agree.
+
+- Identify the actor, action, object, and criterion for judging the outcome. Where a familiar word hides a detail the evidence supplies, restore it. For example, make “確認する” / “check” specific with “予約を保存する前に利用者が料金に同意したか確かめる” / “check whether the customer accepted the fee before the booking was saved.” Repeat precise terms as needed. Avoid word bans, frequency limits, and rotating synonyms.
+- Let the evidence shape each section and the strength of the claim guide each sentence ending. If several sections follow the same pattern, keep the comparisons, explanations, or results that advance the argument and cut redundant questions and summaries.
+- Make hypothetical examples clear from the outset through natural phrasing such as “仮に…” or “Suppose…”. Explain the documented mechanism each illustrates. Describe a study’s task, measurements, and relevant limits where you draw the inference. Keep captions focused on what the figure shows and remove repeated disclaimers.
+- For a retrospective spanning several periods, compare earlier and later cases. What becomes clear only when they are read together? Close by showing how that finding changes a decision in a specific case.
+- Preserve the author’s reasoned judgment. Never invent anyone’s intentions, experiences, reactions, or plans to give the piece a personal voice.
 
 ## Title Rules
 

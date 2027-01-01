@@ -1,34 +1,40 @@
 <section>
-  <h2>A question from last New Year’s Day</h2>
+  <h2>The missing row in last year’s comparison</h2>
   <p>Happy New Year, and thank you for reading Auto Research Digest in 2026.</p>
-  <p><a href="/en/2026-01-01-the-2025-signal-is-operational-boundaries.html">Last New Year’s Day</a>, we imagined opening a product comparison an AI agent had finished for us. One product was missing. The agent had been unable to retrieve its documentation, so the product had quietly disappeared from consideration. How much of that research could we trust the agent to do on its own?</p>
-  <p>Rereading the 31 articles we published in 2026, we kept coming back to two stories about changing a reservation. A few months apart, they gave us two very different answers to a practical question. When should we check the agent’s work?</p>
+  <p><a href="/en/2026-01-01-the-2025-signal-is-operational-boundaries.html">Last New Year’s Day</a>, we imagined an AI agent putting together a product comparison. It couldn’t find documentation for one product, so it left that product out altogether. You could spend hours checking every entry in the table and still overlook the missing row.</p>
+  <p>Rereading the 31 articles we published in 2026, we came across two stories about changing a reservation. In April we wanted to know which date the agent had booked. By July, even a caller who got exactly the date they wanted faced a puzzle much like the one in January’s table.</p>
 </section>
 <section>
-  <h2>April and July, two ways to change a booking</h2>
-  <p>“Actually, make it another day.” In <a href="/en/2026-04-06-voice-agents-become-operational-systems.html">our April piece on voice agents</a>, a caller interrupts the agent as it reads out an option. The voice stops immediately. Behind the scenes, the system is still saving the first date. If you hang up now, which day should you show up?</p>
-  <p>In <a href="/en/2026-07-11-agent-evaluation-measures-execution-path.html">July’s article on evaluation</a>, we compared two ways of moving a booking to Friday. One agent quotes the fee, gets permission and saves the change. The other saves first and asks permission afterward. Both confirmations show the same Friday and the same fee.</p>
-  <p>Both stories were hypothetical. You could answer April’s question by looking up the reservation. The <a href="https://arxiv.org/html/2406.12045v1">first version of τ-bench</a> likewise compares the database after a task with the expected result. July’s question takes a little more digging. Did the caller hear the price while they could still say no? To find out, you have to put the conversation and the database write in order.</p>
+  <h2>Did the caller still have a chance to say no?</h2>
+  <p>“Actually, make it another day.” In the call we imagined for <a href="/en/2026-04-06-voice-agents-become-operational-systems.html">April’s article on voice agents</a>, the agent stops speaking mid-sentence. The system is still saving the first date. If you hang up now, when should you show up?</p>
+  <p>The booking record will tell you. There’s a similar way to evaluate an agent. The <a href="https://arxiv.org/html/2406.12045v1">first version of τ-bench</a> compares the database at the end of a task with an expected state prepared in advance.</p>
+  <p>Suppose the record matches perfectly. Did the caller agree to the change? In <a href="/en/2026-07-11-agent-evaluation-measures-execution-path.html">July</a> we imagined two calls. Both callers get the Friday they asked for, at the same price. One agent quotes the fee, gets permission and confirms the change. The other confirms the change and then asks, “Is that fee all right with you?”</p>
+  <p>Only one caller heard the price in time to say, “In that case, I’ll keep my original date.” Put the two confirmations side by side and you can’t tell which caller it was. By summer we wanted to line up the conversation with the booking record and see whether the quote came before the change.</p>
 </section>
 <section>
-  <h2>August and the paragraph worth keeping</h2>
-  <p>In <a href="/en/2026-08-01-ai-collaboration-starts-with-first-artifact.html">our piece on editing with AI</a>, we imagined asking an agent to make a draft easier to read. Out went the example the writer cared about most. The writer might only realize how much that example mattered on reading the shorter draft.</p>
-  <p>That’s a good reason to start with one passage. Seeing the edit gives the writer something specific to say. “Keep this example and cut the introduction in half.” Now the agent has guidance for the rest of the draft. The cut itself helped the writer discover what they meant.</p>
+  <h2>What a cut can teach a writer</h2>
+  <p>With a reservation, you can say up front, “Tell me the price before I decide.” With a draft, you may have no idea what you want to keep until you read the revision.</p>
+  <p>In <a href="/en/2026-08-01-ai-collaboration-starts-with-first-artifact.html">August’s piece on editing</a>, we imagined asking an agent to make a draft easier to read. Out went the long introduction, along with the example that made the argument click. If the agent edits just one passage first, the writer can read both versions and give a much better instruction.</p>
+  <p>“Keep the example. Cut the introduction in half.”</p>
+  <p>Restoring that one example tells the agent what to preserve in the rest of the draft.</p>
 </section>
 <section>
-  <h2>October and the code a test writer never saw</h2>
-  <p>In <a href="/en/2026-03-30-subagents-become-the-practical-unit-of-work-ai.html">March</a>, we imagined assigning three agents a product each to research. The comparison table came back with a free plan, an enterprise plan and an obsolete specification. The researchers needed to agree on which editions to cover before starting.</p>
-  <p>One of the <a href="/en/2026-10-21-when-multi-agent-systems-deliver-results.html">studies we revisited in October</a> showed why it can also help to withhold information. In <a href="https://arxiv.org/html/2312.13010v3">AgentCoder</a>, the test designer works from the problem statement without seeing the programmer’s solution. If the programmer misreads a requirement, the test writer has an independent chance to catch it. Using the implementation as a model for the expected answer could carry the mistake straight into the test.</p>
-  <p>The study concerned programming tasks. What we’d take to other projects is a pair of questions. Which requirements must everyone see? Whose answer should we keep out of sight until a second person has formed an independent judgment?</p>
+  <h2>Share the requirements, work out the answers independently</h2>
+  <p>In <a href="/en/2026-03-30-subagents-become-the-practical-unit-of-work-ai.html">March</a> we pictured three agents researching one product each. Their comparison mixed a free plan, an enterprise plan and an outdated specification. How much of the price difference came down to the products themselves and how much to the plans? The researchers needed to agree on a tier and a date before collecting prices.</p>
+  <p>What caught our attention in <a href="/en/2026-10-21-when-multi-agent-systems-deliver-results.html">October’s look at a programming study</a> was what the agents could usefully keep to themselves. In <a href="https://arxiv.org/html/2312.13010v3">AgentCoder</a>, the test designer works out the expected behavior from the problem statement without seeing the other agent’s full implementation.</p>
+  <p>Imagine a programmer reading “at least ten items” as “more than ten items.” A test modeled on that code could copy the very mistake it ought to catch. A tester working from the original wording has a good reason to try exactly ten.</p>
 </section>
 <section>
-  <h2>What should still be on hold tomorrow?</h2>
-  <p>When several agents work overnight, someone has to piece together their progress in the morning. In <a href="/en/2026-10-24-personal-assistant-memory-and-agent-coordination.html">our October article on personal assistants</a>, the author described an experiment using dot to read several local Codex conversations and pull together what was finished and which decisions still needed a human.</p>
-  <p>One detail in the article’s hypothetical handoff is easy to overlook. A task the user canceled can still look unfinished. Write “incomplete” in the handoff and the next agent might pick it up. If the instruction was to stop, finding the work untouched in the morning is a sign that things went right.</p>
+  <h2>Three unfinished tasks the next morning</h2>
+  <p>In <a href="/en/2026-10-24-personal-assistant-memory-and-agent-coordination.html">October’s article on personal assistants</a>, the author described an experiment with dot, a personal assistant that read through several local Codex conversations. The appeal was being able to pick out the requests waiting for a reply without reopening every conversation in the morning.</p>
+  <p>Imagine turning the article’s three hypothetical cases into a morning note.</p>
+  <p>The feature is ready, but the tests we requested haven’t run. A second agent is waiting for permission to use a new external service. Yesterday we told a third agent to pause.</p>
+  <p>All three tasks are unfinished. Only the first should proceed on its own. The second needs a reply from us. The third agent is following instructions precisely by doing nothing.</p>
 </section>
 <section>
-  <h2>The first task of 2027</h2>
-  <p>Here’s something we want to try this year. Before handing a task to an agent, write down one moment we might wish we could revisit once the work is done.</p>
-  <p>For a booking, it’s the moment we know the price and can still walk away. For a draft, it’s the first revised passage. Looking back, what surprised us was how early the most useful chance to check the work came.</p>
-  <p>This year we’ll keep starting with scenes like these, ones we hope you’ll recognize in your own work. We’re glad to have you with us. Happy 2027!</p>
+  <h2>Our first comparison of 2027</h2>
+  <p>If we asked for last January’s comparison again today, we’d add one line to the request.</p>
+  <p>“Keep every product in the table, even if you can’t find its documentation.”</p>
+  <p>A blank cell gives us a choice. We can look for another source or decide to leave that product out this time. That’s why the timing of the price quote mattered in July, too. We want the information while we still have a choice.</p>
+  <p>This year we’ll keep looking closely at the decisions people get to make when they use AI. Thank you for joining us, and happy 2027!</p>
 </section>
