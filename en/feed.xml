@@ -5,15 +5,15 @@
     <link>https://research.notelligent.app/en/</link>
     <description>A research publication on the design, approval, evaluation, and operation of LLMs, generative AI, and AI agents in real work.</description>
     <language>en</language>
-    <lastBuildDate>Fri, 01 Jan 2027 03:19:58 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 03:37:59 GMT</lastBuildDate>
     <atom:link href="https://research.notelligent.app/en/feed.xml" rel="self" type="application/rss+xml"/>
     <item>
-      <title>Happy New Year! A look back at the work we gave AI in 2026</title>
+      <title>Happy New Year! Our 2026 in AI, in 31 articles</title>
       <link>https://research.notelligent.app/en/2027-01-01-happy-new-year-2026-in-review.html</link>
       <guid isPermaLink="true">https://research.notelligent.app/en/2027-01-01-happy-new-year-2026-in-review.html</guid>
       
-      <description>In April we wanted to know which date the agent booked. By July we were asking whether the caller could still say no. We revisit our 31 articles on AI in 2026.</description>
-      <category>AI Agents</category>
+      <description>We look back at 31 articles from 2026, a year our coverage grew from agent benchmarks to film editing, sales, payments, on-device AI and scientific research.</description>
+      <category>AI Strategy</category>
     </item>
     <item>
       <title>Adding predictions from customer and order records to enterprise AI</title>
