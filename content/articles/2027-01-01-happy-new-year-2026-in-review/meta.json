@@ -1,32 +1,69 @@
 {
   "slug": "happy-new-year-2026-in-review",
   "date": "2027-01-01",
-  "titleJa": "あけましておめでとうございます。AIに仕事を任せた2026年を振り返る",
-  "titleEn": "Happy New Year! A look back at the work we gave AI in 2026",
-  "summaryJa": "4月に知りたかったのは「結局、何日に予約されたか」。7月には「料金を聞いてから断れたか」が問題になりました。2026年の31本を読み返し、予約変更、推敲、テスト、翌朝の引き継ぎを振り返ります。",
-  "summaryEn": "In April we wanted to know which date the agent booked. By July we were asking whether the caller could still say no. We revisit our 31 articles on AI in 2026.",
-  "seoTitleJa": "2026年のAIエージェントを振り返る｜2027年の新年のご挨拶",
-  "seoTitleEn": "Happy New Year 2027! Looking back at AI agents in 2026",
-  "teaserJa": "「やっぱり別の日に」。AIの声が止まったとき、予約の変更も止まったでしょうか。",
-  "teaserEn": "“Actually, make it another day.” The voice went quiet. Did the booking change stop too?",
-  "category": "AI Agents",
+  "titleJa": "あけましておめでとうございます。31本の記事で振り返る2026年のAI",
+  "titleEn": "Happy New Year! Our 2026 in AI, in 31 articles",
+  "summaryJa": "2026年の本誌は、AIエージェントの性能比較から、映像制作や営業、決済、端末内AI、科学研究へと調査の対象を広げました。31本を通して、分野ごとに変わったAIの役割を振り返ります。",
+  "summaryEn": "We look back at 31 articles from 2026, a year our coverage grew from agent benchmarks to film editing, sales, payments, on-device AI and scientific research.",
+  "seoTitleJa": "2026年のAIを31本で振り返る｜2027年の新年のご挨拶",
+  "seoTitleEn": "2026 in AI through 31 articles | Happy New Year 2027",
+  "teaserJa": "春に追ったのはエージェントの性能。秋にはスマホのメモから研究室の実験まで、本誌の関心が広がりました。",
+  "teaserEn": "From agent benchmarks to film editing, smartphone apps and research labs, here’s how our view of AI changed in 2026.",
+  "category": "AI Strategy",
   "tags": [
+    "Year in Review",
     "AI Agents",
-    "Evaluation",
-    "Voice AI",
-    "Multi-Agent Systems"
+    "AI Workflows",
+    "On-Device AI",
+    "AI Research"
   ],
   "publishedSources": [
     {
-      "label": "tau-bench: A Benchmark for Tool-Agent-User Interaction in Real-World Domains",
-      "url": "https://arxiv.org/html/2406.12045v1",
-      "type": "paper",
-      "publishedAt": "2024-06-17"
+      "label": "MCP 2025-11-25: Tools",
+      "url": "https://modelcontextprotocol.io/specification/2025-11-25/server/tools",
+      "type": "official",
+      "publishedAt": "2025-11-25"
     },
     {
-      "label": "AgentCoder: Multi-Agent Code Generation with Effective Testing and Self-optimisation, v3",
-      "url": "https://arxiv.org/html/2312.13010v3",
+      "label": "Adobe: Generative Extend GA",
+      "url": "https://news.adobe.com/news/2025/04/new-ai-innovation-in-industry",
+      "type": "official",
+      "publishedAt": "2025-04-02"
+    },
+    {
+      "label": "ACP lifecycle",
+      "url": "https://www.agenticcommerce.dev/docs/concepts/lifecycle",
+      "type": "official"
+    },
+    {
+      "label": "Apple Foundation Models framework",
+      "url": "https://developer.apple.com/foundation-models-framework/",
+      "type": "official"
+    },
+    {
+      "label": "ML Kit GenAI overview",
+      "url": "https://developers.google.com/ml-kit/genai",
+      "type": "official"
+    },
+    {
+      "label": "NVIDIA Kumo overview",
+      "url": "https://docs.nvidia.com/sdgm/about-nvidia-kumo/overview",
+      "type": "official"
+    },
+    {
+      "label": "Mozilla maintainer report",
+      "url": "https://blog.mozilla.org/en/firefox/hardening-firefox-anthropic-red-team/",
+      "type": "official"
+    },
+    {
+      "label": "Accelerating scientific discovery with Co-Scientist",
+      "url": "https://www.nature.com/articles/s41586-026-10644-y",
       "type": "paper"
+    },
+    {
+      "label": "Google Research: Accelerating scientific breakthroughs with an AI co-scientist",
+      "url": "https://research.google/blog/accelerating-scientific-breakthroughs-with-an-ai-co-scientist/",
+      "type": "official"
     }
   ],
   "draft": false

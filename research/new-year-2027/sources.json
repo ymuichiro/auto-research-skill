@@ -1,9 +1,87 @@
 [
   {
+    "label": "OpenAI: Introducing Operator",
+    "url": "https://openai.com/index/introducing-operator/",
+    "type": "official",
+    "publishedAt": "2025-01-23"
+  },
+  {
+    "label": "Google: Announcing the Agent2Agent Protocol (A2A)",
+    "url": "https://developers.googleblog.com/en/a2a-a-new-era-of-agent-interoperability/",
+    "type": "official",
+    "publishedAt": "2025-04-09"
+  },
+  {
+    "label": "MCP 2025-06-18: Tools",
+    "url": "https://modelcontextprotocol.io/specification/2025-06-18/server/tools",
+    "type": "official",
+    "publishedAt": "2025-06-18"
+  },
+  {
+    "label": "OpenAI: Introducing GPT-5 for developers",
+    "url": "https://openai.com/index/introducing-gpt-5-for-developers/",
+    "type": "official",
+    "publishedAt": "2025-08-07"
+  },
+  {
+    "label": "Anthropic: Building agents with the Claude Agent SDK",
+    "url": "https://claude.com/blog/building-agents-with-the-claude-agent-sdk",
+    "type": "official",
+    "publishedAt": "2025-09-29"
+  },
+  {
+    "label": "OpenAI: Introducing AgentKit",
+    "url": "https://openai.com/index/introducing-agentkit/",
+    "type": "official",
+    "publishedAt": "2025-10-06"
+  },
+  {
+    "label": "Microsoft: Introducing Multi-Agent Workflows in Foundry Agent Service",
+    "url": "https://devblogs.microsoft.com/foundry/introducing-multi-agent-workflows-in-foundry-agent-service/",
+    "type": "official",
+    "publishedAt": "2025-11-25"
+  },
+  {
+    "label": "AWS: AgentCore adds quality evaluations and policy controls (preview)",
+    "url": "https://aws.amazon.com/blogs/aws/amazon-bedrock-agentcore-adds-quality-evaluations-and-policy-controls-for-deploying-trusted-ai-agents/",
+    "type": "official",
+    "publishedAt": "2025-12-02"
+  },
+  {
     "label": "Anthropic: Demystifying Evals for AI Agents",
     "url": "https://www.anthropic.com/engineering/demystifying-evals-for-ai-agents",
     "type": "official",
     "publishedAt": "2026-01-09"
+  },
+  {
+    "label": "Anthropic: Writing effective tools for agents",
+    "url": "https://www.anthropic.com/engineering/writing-tools-for-agents",
+    "type": "official",
+    "publishedAt": "2025-09-11"
+  },
+  {
+    "label": "The BrowserGym Ecosystem for Web Agent Research",
+    "url": "https://arxiv.org/html/2412.05467v1",
+    "type": "paper",
+    "publishedAt": "2024-12-06"
+  },
+  {
+    "label": "RE-Bench: Evaluating frontier AI R&D capabilities of language model agents against human experts",
+    "url": "https://arxiv.org/html/2411.15114v1",
+    "type": "paper",
+    "publishedAt": "2024-11-22"
+  },
+  {
+    "label": "SWE-bench: Can Language Models Resolve Real-World GitHub Issues? (v1)",
+    "url": "https://arxiv.org/html/2310.06770v1",
+    "type": "paper",
+    "publishedAt": "2023-10-10"
+  },
+  {
+    "label": "WebArena: A Realistic Web Environment for Building Autonomous Agents",
+    "url": "https://arxiv.org/html/2307.13854v2",
+    "type": "paper",
+    "publishedAt": "2023-10-24"
   },
   {
     "label": "tau-bench: A Benchmark for Tool-Agent-User Interaction in Real-World Domains",
@@ -12,10 +90,328 @@
     "publishedAt": "2024-06-17"
   },
   {
+    "label": "OpenAI: Introducing OpenAI Frontier",
+    "url": "https://openai.com/index/introducing-openai-frontier/",
+    "type": "official",
+    "publishedAt": "2026-02-05"
+  },
+  {
+    "label": "AWS: Policy in Amazon Bedrock AgentCore is now generally available",
+    "url": "https://aws.amazon.com/about-aws/whats-new/2026/03/policy-amazon-bedrock-agentcore-generally-available/",
+    "type": "official",
+    "publishedAt": "2026-03-03"
+  },
+  {
     "label": "Anthropic: Building Effective Agents",
     "url": "https://www.anthropic.com/engineering/building-effective-agents",
     "type": "official",
     "publishedAt": "2024-12-19"
+  },
+  {
+    "label": "OpenAI: Designing AI agents to resist prompt injection",
+    "url": "https://openai.com/index/designing-agents-to-resist-prompt-injection/",
+    "type": "official",
+    "publishedAt": "2026-03-11"
+  },
+  {
+    "label": "AgentDojo: A Dynamic Environment to Evaluate Attacks and Defenses for LLM Agents (v1)",
+    "url": "https://arxiv.org/html/2406.13352v1",
+    "type": "paper",
+    "publishedAt": "2024-06-19"
+  },
+  {
+    "label": "Anthropic: Our framework for developing safe and trustworthy agents",
+    "url": "https://www.anthropic.com/news/our-framework-for-developing-safe-and-trustworthy-agents",
+    "type": "official",
+    "publishedAt": "2025-08-04"
+  },
+  {
+    "label": "OpenAI: Codex Security, now in research preview",
+    "url": "https://openai.com/index/codex-security-now-in-research-preview/",
+    "type": "official",
+    "publishedAt": "2026-03-06"
+  },
+  {
+    "label": "OpenAI: Introducing apps in ChatGPT and the new Apps SDK",
+    "url": "https://openai.com/index/introducing-apps-in-chatgpt/",
+    "type": "official",
+    "publishedAt": "2025-10-06"
+  },
+  {
+    "label": "Microsoft: Copilot Chat announcement",
+    "url": "https://www.microsoft.com/en-us/copilot/blog/2025/01/15/copilot-for-all-introducing-microsoft-365-copilot-chat/",
+    "type": "official",
+    "publishedAt": "2025-01-15"
+  },
+  {
+    "label": "OpenAI: canvas launch",
+    "url": "https://openai.com/index/introducing-canvas/",
+    "type": "official",
+    "publishedAt": "2024-10-03"
+  },
+  {
+    "label": "Google: Gemini Canvas launch",
+    "url": "https://blog.google/products-and-platforms/products/gemini/gemini-collaboration-features/",
+    "type": "official",
+    "publishedAt": "2025-03-18"
+  },
+  {
+    "label": "Anthropic: Claude 3.5 Sonnet and Artifacts announcement",
+    "url": "https://www.anthropic.com/news/claude-3-5-sonnet",
+    "type": "official",
+    "publishedAt": "2024-06-21"
+  },
+  {
+    "label": "Microsoft: Copilot Pages and agents",
+    "url": "https://www.microsoft.com/en-us/copilot/blog/2024/09/16/microsoft-365-copilot-wave-2-pages-python-in-excel-and-agents/",
+    "type": "official",
+    "publishedAt": "2024-09-16"
+  },
+  {
+    "label": "Cocoa: Co-Planning and Co-Execution with AI Agents (v1, full text)",
+    "url": "https://arxiv.org/html/2412.10999v1",
+    "type": "paper",
+    "publishedAt": "2024-12-14"
+  },
+  {
+    "label": "The Keyhole Effect: Why Chat Interfaces Fail at Data Analysis (v1)",
+    "url": "https://arxiv.org/abs/2602.00947v1",
+    "type": "paper",
+    "publishedAt": "2026-02-01"
+  },
+  {
+    "label": "Anthropic: Cowork and plugins for teams (February 24, 2026)",
+    "url": "https://claude.com/blog/cowork-plugins-across-enterprise",
+    "type": "official",
+    "publishedAt": "2026-02-24"
+  },
+  {
+    "label": "OpenAI: ChatGPT agent launch",
+    "url": "https://openai.com/index/introducing-chatgpt-agent/",
+    "type": "official",
+    "publishedAt": "2025-07-17"
+  },
+  {
+    "label": "Anthropic: Claude release notes (January 12, 2026 entry)",
+    "url": "https://support.claude.com/en/articles/12138966-release-notes",
+    "type": "official",
+    "publishedAt": "2026-01-12"
+  },
+  {
+    "label": "Microsoft: Copilot Cowork (March 9, 2026)",
+    "url": "https://www.microsoft.com/en-us/copilot/blog/2026/03/09/copilot-cowork-a-new-way-of-getting-work-done/",
+    "type": "official",
+    "publishedAt": "2026-03-09"
+  },
+  {
+    "label": "Anthropic: Put Claude to work on your computer (March 23, 2026)",
+    "url": "https://claude.com/blog/dispatch-and-computer-use",
+    "type": "official",
+    "publishedAt": "2026-03-23"
+  },
+  {
+    "label": "Microsoft Build 2025: Entra Agent ID preview",
+    "url": "https://blogs.microsoft.com/blog/2025/05/19/microsoft-build-2025-the-age-of-ai-agents-and-building-the-open-agentic-web/",
+    "type": "official",
+    "publishedAt": "2025-05-19"
+  },
+  {
+    "label": "Microsoft Ignite 2025 Book of News: section 5.2.1 Entra",
+    "url": "https://news.microsoft.com/ignite-2025-book-of-news/",
+    "type": "official",
+    "publishedAt": "2025-11-18"
+  },
+  {
+    "label": "AWS: Introducing Amazon Bedrock AgentCore (preview)",
+    "url": "https://aws.amazon.com/blogs/aws/introducing-amazon-bedrock-agentcore-securely-deploy-and-operate-ai-agents-at-any-scale/",
+    "type": "official",
+    "publishedAt": "2025-07-16"
+  },
+  {
+    "label": "Auth0 Token Vault: Secure Token Exchange for AI Agents",
+    "url": "https://auth0.com/blog/auth0-token-vault-secure-token-exchange-for-ai-agents/",
+    "type": "official",
+    "publishedAt": "2025-10-09"
+  },
+  {
+    "label": "MCP 2025-11-25: Authorization",
+    "url": "https://modelcontextprotocol.io/specification/2025-11-25/basic/authorization",
+    "type": "official",
+    "publishedAt": "2025-11-25"
+  },
+  {
+    "label": "IETF RFC 7009: OAuth 2.0 Token Revocation",
+    "url": "https://www.rfc-editor.org/rfc/rfc7009.html",
+    "type": "official",
+    "publishedAt": "2013-08-22"
+  },
+  {
+    "label": "AWS: AgentCore Runtime AG-UI support",
+    "url": "https://aws.amazon.com/about-aws/whats-new/2026/03/amazon-bedrock-agentcore-runtime-ag-ui-protocol/",
+    "type": "official",
+    "publishedAt": "2026-03-13"
+  },
+  {
+    "label": "MCP 2025-11-25: Tools",
+    "url": "https://modelcontextprotocol.io/specification/2025-11-25/server/tools",
+    "type": "official",
+    "publishedAt": "2025-11-25"
+  },
+  {
+    "label": "MCP 2025-11-25: experimental Tasks",
+    "url": "https://modelcontextprotocol.io/specification/2025-11-25/basic/utilities/tasks",
+    "type": "official",
+    "publishedAt": "2025-11-25"
+  },
+  {
+    "label": "A2A protocol ships v1.0",
+    "url": "https://a2a-protocol.org/dev/blog/2026/03/12/a2a-protocol-ships-v10-production-ready-standard-for-agent-to-agent-communication/",
+    "type": "official",
+    "publishedAt": "2026-03-12"
+  },
+  {
+    "label": "A2A v1.0.0: pinned specification",
+    "url": "https://github.com/a2aproject/A2A/blob/173695755607e884aa9acf8ce4feed90e32727a1/docs/specification.md",
+    "type": "official",
+    "publishedAt": "2026-03-12"
+  },
+  {
+    "label": "AG-UI: event concepts, March 28 pinned snapshot",
+    "url": "https://github.com/ag-ui-protocol/ag-ui/blob/fe6505700a87bdc2574fec9302909fe2e994ce4d/docs/concepts/events.mdx",
+    "type": "official",
+    "publishedAt": "2026-03-28"
+  },
+  {
+    "label": "AG-UI: state concepts, March 28 pinned snapshot",
+    "url": "https://github.com/ag-ui-protocol/ag-ui/blob/fe6505700a87bdc2574fec9302909fe2e994ce4d/docs/concepts/state.mdx",
+    "type": "official",
+    "publishedAt": "2026-03-28"
+  },
+  {
+    "label": "Runway: Gen-4",
+    "url": "https://runway.com/research/introducing-runway-gen-4",
+    "type": "official",
+    "publishedAt": "2025-03-31"
+  },
+  {
+    "label": "Runway: Gen-4.5",
+    "url": "https://runway.com/research/introducing-runway-gen-4.5",
+    "type": "official",
+    "publishedAt": "2025-12-01"
+  },
+  {
+    "label": "Runway: changelog, entries through March 28",
+    "url": "https://runway.com/changelog",
+    "type": "official",
+    "publishedAt": "2026-01-21"
+  },
+  {
+    "label": "Google: Veo 3.1 and Flow updates",
+    "url": "https://blog.google/innovation-and-ai/products/veo-updates-flow/",
+    "type": "official",
+    "publishedAt": "2025-10-15"
+  },
+  {
+    "label": "Google: Veo 3.1 Ingredients to Video",
+    "url": "https://blog.google/innovation-and-ai/technology/ai/veo-3-1-ingredients-to-video/",
+    "type": "official",
+    "publishedAt": "2026-01-13"
+  },
+  {
+    "label": "Adobe: Firefly Video public beta",
+    "url": "https://news.adobe.com/news/2025/02/firefly-web-app-commercially-safe",
+    "type": "official",
+    "publishedAt": "2025-02-12"
+  },
+  {
+    "label": "Adobe: Generative Extend GA",
+    "url": "https://news.adobe.com/news/2025/04/new-ai-innovation-in-industry",
+    "type": "official",
+    "publishedAt": "2025-04-02"
+  },
+  {
+    "label": "Adobe: Firefly video editor beta and partner editing",
+    "url": "https://blog.adobe.com/en/publish/2025/12/16/adobe-firefly-improves-ai-video-creation-tools-new-models-unlimited-generations",
+    "type": "official",
+    "publishedAt": "2025-12-16"
+  },
+  {
+    "label": "Luma: Ray3 Modify",
+    "url": "https://lumalabs.ai/news/ray3-modify",
+    "type": "official",
+    "publishedAt": "2025-12-18"
+  },
+  {
+    "label": "Luma: Ray3.14",
+    "url": "https://lumalabs.ai/news/ray3_14",
+    "type": "official",
+    "publishedAt": "2026-01-26"
+  },
+  {
+    "label": "OpenAI: Sora 2 launch",
+    "url": "https://openai.com/index/sora-2/",
+    "type": "official",
+    "publishedAt": "2025-09-30"
+  },
+  {
+    "label": "OpenAI: Launching Sora responsibly",
+    "url": "https://openai.com/index/launching-sora-responsibly/",
+    "type": "official",
+    "publishedAt": "2025-09-30"
+  },
+  {
+    "label": "OpenAI: Video generation models as world simulators",
+    "url": "https://openai.com/index/video-generation-models-as-world-simulators/",
+    "type": "official",
+    "publishedAt": "2024-02-15"
+  },
+  {
+    "label": "Sora: app discontinuation announced March24",
+    "url": "https://x.com/soraofficialapp/status/2036546752535470382",
+    "type": "official",
+    "publishedAt": "2026-03-24"
+  },
+  {
+    "label": "Luma: Ray3.14 launch user guide",
+    "url": "https://lumalabs.ai/learning-hub/ray314-user-guide",
+    "type": "official",
+    "publishedAt": "2026-01-23"
+  },
+  {
+    "label": "OpenAI: Introducing GPT-5.4 mini and nano",
+    "url": "https://openai.com/index/introducing-gpt-5-4-mini-and-nano/",
+    "type": "official",
+    "publishedAt": "2026-03-17"
+  },
+  {
+    "label": "Google ADK: workflow agents, March 30 snapshot",
+    "url": "https://github.com/google/adk-docs/blob/ddd466022537fd9910a045a0fff3f924560ce1e5/docs/agents/workflow-agents/index.md",
+    "type": "official",
+    "publishedAt": "2026-03-30"
+  },
+  {
+    "label": "Google ADK: parallel research and synthesis example, March 30 snapshot",
+    "url": "https://github.com/google/adk-docs/blob/ddd466022537fd9910a045a0fff3f924560ce1e5/examples/python/snippets/agents/workflow-agents/parallel_agent_web_research.py",
+    "type": "official",
+    "publishedAt": "2026-03-30"
+  },
+  {
+    "label": "AWS: Amazon Bedrock announces general availability of multi-agent collaboration",
+    "url": "https://aws.amazon.com/blogs/machine-learning/amazon-bedrock-announces-general-availability-of-multi-agent-collaboration/",
+    "type": "official",
+    "publishedAt": "2025-03-10"
+  },
+  {
+    "label": "Microsoft Agent Framework: workflow as agent with session, March 30 snapshot",
+    "url": "https://github.com/microsoft/agent-framework/blob/0f81c277d95ec6a149b7814db1ab324fd699e087/python/samples/03-workflows/agents/workflow_as_agent_with_session.py",
+    "type": "official",
+    "publishedAt": "2026-03-30"
+  },
+  {
+    "label": "Microsoft Agent Framework: checkpoint sample, March 30 snapshot",
+    "url": "https://github.com/microsoft/agent-framework/blob/0f81c277d95ec6a149b7814db1ab324fd699e087/python/samples/03-workflows/checkpoint/workflow_as_agent_checkpoint.py",
+    "type": "official",
+    "publishedAt": "2026-03-30"
   },
   {
     "label": "Anthropic: How we built our multi-agent research system",
@@ -77,10 +473,440 @@
     "publishedAt": "2026-02-02"
   },
   {
+    "label": "Retrieval-Augmented Generation (v1)",
+    "url": "https://arxiv.org/abs/2005.11401v1",
+    "type": "paper",
+    "publishedAt": "2020-05-22"
+  },
+  {
+    "label": "LangGraph v0.2 checkpoints",
+    "url": "https://www.langchain.com/blog/langgraph-v0-2",
+    "type": "official",
+    "publishedAt": "2024-08-07"
+  },
+  {
+    "label": "LangGraph long-term memory announcement",
+    "url": "https://www.langchain.com/blog/launching-long-term-memory-support-in-langgraph",
+    "type": "official",
+    "publishedAt": "2024-10-08"
+  },
+  {
+    "label": "Generative Agents (v1)",
+    "url": "https://arxiv.org/abs/2304.03442v1",
+    "type": "paper",
+    "publishedAt": "2023-04-07"
+  },
+  {
+    "label": "MemGPT (v1)",
+    "url": "https://arxiv.org/abs/2310.08560v1",
+    "type": "paper",
+    "publishedAt": "2023-10-12"
+  },
+  {
+    "label": "A-MEM (v1)",
+    "url": "https://arxiv.org/abs/2502.12110v1",
+    "type": "paper",
+    "publishedAt": "2025-02-17"
+  },
+  {
+    "label": "Zep (v1)",
+    "url": "https://arxiv.org/abs/2501.13956v1",
+    "type": "paper",
+    "publishedAt": "2025-01-20"
+  },
+  {
+    "label": "Letta Code Context Repositories",
+    "url": "https://www.letta.com/blog/context-repositories/",
+    "type": "official",
+    "publishedAt": "2026-02-12"
+  },
+  {
+    "label": "Letta memory blocks technical explanation",
+    "url": "https://www.letta.com/blog/memory-blocks/",
+    "type": "official",
+    "publishedAt": "2025-05-14"
+  },
+  {
+    "label": "ChatGPT memory and controls",
+    "url": "https://openai.com/index/memory-and-new-controls-for-chatgpt/",
+    "type": "official",
+    "publishedAt": "2024-02-13"
+  },
+  {
+    "label": "LoCoMo (ACL 2024)",
+    "url": "https://aclanthology.org/2024.acl-long.747/",
+    "type": "paper"
+  },
+  {
+    "label": "LongMemEval (v2)",
+    "url": "https://arxiv.org/abs/2410.10813v2",
+    "type": "paper",
+    "publishedAt": "2025-03-04"
+  },
+  {
+    "label": "OpenAI: Introducing the Codex app",
+    "url": "https://openai.com/index/introducing-the-codex-app/",
+    "type": "official",
+    "publishedAt": "2026-02-02"
+  },
+  {
+    "label": "OpenAI: GPT-5.3-Codex-Spark",
+    "url": "https://openai.com/index/introducing-gpt-5-3-codex-spark/",
+    "type": "official",
+    "publishedAt": "2026-02-12"
+  },
+  {
+    "label": "Anthropic: Harness design for long-running application development",
+    "url": "https://www.anthropic.com/engineering/harness-design-long-running-apps",
+    "type": "official",
+    "publishedAt": "2026-03-24"
+  },
+  {
+    "label": "Anthropic: Claude Code auto mode",
+    "url": "https://www.anthropic.com/engineering/claude-code-auto-mode",
+    "type": "official",
+    "publishedAt": "2026-03-25"
+  },
+  {
+    "label": "Anthropic: Quantifying infrastructure noise in agentic coding evals",
+    "url": "https://www.anthropic.com/engineering/infrastructure-noise",
+    "type": "official",
+    "publishedAt": "2026-02-05"
+  },
+  {
+    "label": "GitHub: Research, plan, and code with Copilot cloud agent",
+    "url": "https://github.blog/changelog/2026-04-01-research-plan-and-code-with-copilot-cloud-agent/",
+    "type": "official",
+    "publishedAt": "2026-04-01"
+  },
+  {
+    "label": "GitHub: Parallel validation tools",
+    "url": "https://github.blog/changelog/2026-04-10-copilot-cloud-agents-validation-tools-are-now-20-faster/",
+    "type": "official",
+    "publishedAt": "2026-04-10"
+  },
+  {
+    "label": "GitHub Mobile: Copilot tab and native session logs",
+    "url": "https://github.blog/changelog/2026-04-01-github-mobile-stay-in-flow-with-a-refreshed-copilot-tab-and-native-session-logs/",
+    "type": "official",
+    "publishedAt": "2026-04-01"
+  },
+  {
+    "label": "Google: Jules public beta",
+    "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/jules/",
+    "type": "official",
+    "publishedAt": "2025-05-20"
+  },
+  {
+    "label": "Google: Jules out of beta",
+    "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/jules-now-available/",
+    "type": "official",
+    "publishedAt": "2025-08-06"
+  },
+  {
+    "label": "AWS: DevOps Agent generally available",
+    "url": "https://aws.amazon.com/about-aws/whats-new/2026/03/aws-devops-agent-generally-available/",
+    "type": "official",
+    "publishedAt": "2026-03-31"
+  },
+  {
+    "label": "GitHub: Persistent commit signature verification preview",
+    "url": "https://github.blog/changelog/2024-11-12-persistent-commit-signature-verification-now-in-public-preview/",
+    "type": "official",
+    "publishedAt": "2024-11-13"
+  },
+  {
+    "label": "GitHub: Remote control CLI sessions public preview",
+    "url": "https://github.blog/changelog/2026-04-13-remote-control-cli-sessions-on-web-and-mobile-in-public-preview/",
+    "type": "official",
+    "publishedAt": "2026-04-13"
+  },
+  {
+    "label": "Anthropic: Scaling Managed Agents: Decoupling the brain from the hands",
+    "url": "https://www.anthropic.com/engineering/managed-agents",
+    "type": "official",
+    "publishedAt": "2026-04-08"
+  },
+  {
+    "label": "OpenAI: The next evolution of the Agents SDK",
+    "url": "https://openai.com/index/the-next-evolution-of-the-agents-sdk/",
+    "type": "official",
+    "publishedAt": "2026-04-15"
+  },
+  {
+    "label": "OpenAI: Codex for (almost) everything",
+    "url": "https://openai.com/index/codex-for-almost-everything/",
+    "type": "official",
+    "publishedAt": "2026-04-16"
+  },
+  {
     "label": "AWS: AgentCore Evaluations generally available",
     "url": "https://aws.amazon.com/about-aws/whats-new/2026/03/agentcore-evaluations-generally-available/",
     "type": "official",
     "publishedAt": "2026-03-31"
+  },
+  {
+    "label": "Google ADK: State, April 20 cutoff snapshot",
+    "url": "https://github.com/google/adk-docs/blob/63a9a5264fb5a54d7e738d15076ab3155a48f9d4/docs/sessions/state.md",
+    "type": "official",
+    "publishedAt": "2026-04-17"
+  },
+  {
+    "label": "Google ADK: Artifacts, April 20 cutoff snapshot",
+    "url": "https://github.com/google/adk-docs/blob/63a9a5264fb5a54d7e738d15076ab3155a48f9d4/docs/artifacts/index.md",
+    "type": "official",
+    "publishedAt": "2026-04-17"
+  },
+  {
+    "label": "OpenAI Agents SDK: Sandbox concepts, April 20 snapshot",
+    "url": "https://github.com/openai/openai-agents-python/blob/5d300f06daccc321d621e16bc97ab37e20d65648/docs/sandbox/guide.md",
+    "type": "official",
+    "publishedAt": "2026-04-20"
+  },
+  {
+    "label": "OpenAI Agents SDK: Agent memory, April 20 snapshot",
+    "url": "https://github.com/openai/openai-agents-python/blob/5d300f06daccc321d621e16bc97ab37e20d65648/docs/sandbox/memory.md",
+    "type": "official",
+    "publishedAt": "2026-04-20"
+  },
+  {
+    "label": "OpenAI: Developers can now submit apps to ChatGPT",
+    "url": "https://openai.com/index/developers-can-now-submit-apps-to-chatgpt/",
+    "type": "official",
+    "publishedAt": "2025-12-17"
+  },
+  {
+    "label": "Anthropic: Discover tools that work with Claude",
+    "url": "https://claude.com/blog/connectors-directory",
+    "type": "official",
+    "publishedAt": "2025-07-14"
+  },
+  {
+    "label": "Google Cloud: Scaling AI agents with Marketplace and Gemini Enterprise",
+    "url": "https://cloud.google.com/blog/topics/partners/google-cloud-ai-agent-marketplace",
+    "type": "official",
+    "publishedAt": "2025-10-14"
+  },
+  {
+    "label": "AWS: Introducing AI agents and tools in Marketplace",
+    "url": "https://aws.amazon.com/about-aws/whats-new/2025/07/ai-agents-tools-aws-marketplace/",
+    "type": "official",
+    "publishedAt": "2025-07-16"
+  },
+  {
+    "label": "AWS: Marketplace pricing flexibility and simplified deployment",
+    "url": "https://aws.amazon.com/about-aws/whats-new/2025/10/aws-marketplace-pricing-ai-agents-tools/",
+    "type": "official",
+    "publishedAt": "2025-10-31"
+  },
+  {
+    "label": "AWS: Marketplace agent mode and AI-enhanced search",
+    "url": "https://aws.amazon.com/about-aws/whats-new/2025/11/aws-marketplace-agent-mode-ai-enhanced-search/",
+    "type": "official",
+    "publishedAt": "2025-11-30"
+  },
+  {
+    "label": "Microsoft: Introducing the Agent Store",
+    "url": "https://devblogs.microsoft.com/microsoft365dev/introducing-the-agent-store-build-publish-and-discover-agents-in-microsoft-365-copilot/",
+    "type": "official",
+    "publishedAt": "2025-05-22"
+  },
+  {
+    "label": "Microsoft: Agent Store, April 27 cutoff snapshot",
+    "url": "https://github.com/MicrosoftDocs/microsoft-365-docs/blob/79dbe66d278ce0f9fc407ae7fd4909dd8ff94d76/copilot/copilot-agent-store.md",
+    "type": "official",
+    "publishedAt": "2026-04-20"
+  },
+  {
+    "label": "Anthropic: Effective harnesses for long-running agents",
+    "url": "https://www.anthropic.com/engineering/effective-harnesses-for-long-running-agents",
+    "type": "official",
+    "publishedAt": "2025-11-26"
+  },
+  {
+    "label": "Microsoft: Agent Framework Version 1.0",
+    "url": "https://devblogs.microsoft.com/agent-framework/microsoft-agent-framework-version-1-0/",
+    "type": "official",
+    "publishedAt": "2026-04-03"
+  },
+  {
+    "label": "Microsoft: Agent Governance Toolkit",
+    "url": "https://opensource.microsoft.com/blog/2026/04/02/introducing-the-agent-governance-toolkit-open-source-runtime-security-for-ai-agents/",
+    "type": "official",
+    "publishedAt": "2026-04-02"
+  },
+  {
+    "label": "Google Cloud: Introducing Gemini Enterprise Agent Platform",
+    "url": "https://cloud.google.com/blog/products/ai-machine-learning/introducing-gemini-enterprise-agent-platform",
+    "type": "official",
+    "publishedAt": "2026-04-22"
+  },
+  {
+    "label": "AWS: Agent Registry preview",
+    "url": "https://aws.amazon.com/blogs/machine-learning/the-future-of-managing-agents-at-scale-aws-agent-registry-now-in-preview/",
+    "type": "official",
+    "publishedAt": "2026-04-09"
+  },
+  {
+    "label": "Canva: Introducing Magic Studio",
+    "url": "https://www.canva.com/newsroom/news/magic-studio/",
+    "type": "official",
+    "publishedAt": "2023-10-04"
+  },
+  {
+    "label": "OpenAI: Image generation API",
+    "url": "https://openai.com/index/image-generation-api/",
+    "type": "official",
+    "publishedAt": "2025-04-23"
+  },
+  {
+    "label": "Adobe: Firefly Services and Custom Models",
+    "url": "https://news.adobe.com/news/news-details/2024/adobe-introduces-firefly-services-and-custom-models-to-accelerate-enterprise-content-creation-and-production",
+    "type": "official",
+    "publishedAt": "2024-03-26"
+  },
+  {
+    "label": "PptxGenJS: api-images",
+    "url": "https://github.com/gitbrent/PptxGenJS/blob/f7b4b9b69e57ba1448f021053929704a984e79ed/docs/api-images.md",
+    "type": "official",
+    "publishedAt": "2025-06-29"
+  },
+  {
+    "label": "PptxGenJS: api-text",
+    "url": "https://github.com/gitbrent/PptxGenJS/blob/f7b4b9b69e57ba1448f021053929704a984e79ed/docs/api-text.md",
+    "type": "official",
+    "publishedAt": "2025-06-29"
+  },
+  {
+    "label": "PptxGenJS: api-charts",
+    "url": "https://github.com/gitbrent/PptxGenJS/blob/f7b4b9b69e57ba1448f021053929704a984e79ed/docs/api-charts.md",
+    "type": "official",
+    "publishedAt": "2025-06-29"
+  },
+  {
+    "label": "Google Slides API: fixed May8 schema",
+    "url": "https://github.com/googleapis/google-api-nodejs-client/blob/7fa3d498cd5973402ed52f7516454c56c5be8be2/src/apis/slides/v1.ts",
+    "type": "official",
+    "publishedAt": "2026-05-08"
+  },
+  {
+    "label": "PptxGenJS: masters",
+    "url": "https://github.com/gitbrent/PptxGenJS/blob/f7b4b9b69e57ba1448f021053929704a984e79ed/docs/masters.md",
+    "type": "official",
+    "publishedAt": "2025-06-29"
+  },
+  {
+    "label": "Microsoft PowerPoint: insert slides",
+    "url": "https://github.com/OfficeDev/office-js-docs-pr/blob/78dfc8e76f59d7d9f6727ac3f4d76c1a2552cd7d/docs/powerpoint/insert-slides-into-presentation.md",
+    "type": "official",
+    "publishedAt": "2026-05-08"
+  },
+  {
+    "label": "PPTAgent v3",
+    "url": "https://arxiv.org/abs/2501.03936v3",
+    "type": "paper",
+    "publishedAt": "2025-02-21"
+  },
+  {
+    "label": "PreGenie v1",
+    "url": "https://arxiv.org/abs/2505.21660v1",
+    "type": "paper",
+    "publishedAt": "2025-05-27"
+  },
+  {
+    "label": "DeepPresenter v3",
+    "url": "https://arxiv.org/abs/2602.22839v3",
+    "type": "paper",
+    "publishedAt": "2026-04-20"
+  },
+  {
+    "label": "AWS: Partner Central opportunity creation",
+    "url": "https://aws.amazon.com/about-aws/whats-new/2026/05/aws-partner-central-agents-oppo/",
+    "type": "official",
+    "publishedAt": "2026-05-15"
+  },
+  {
+    "label": "AWS: Introducing Partner Central agents",
+    "url": "https://aws.amazon.com/blogs/apn/introducing-aws-partner-central-agents/",
+    "type": "official",
+    "publishedAt": "2026-03-16"
+  },
+  {
+    "label": "Salesforce: Agentforce Sales",
+    "url": "https://www.salesforce.com/news/stories/agentforce-sales-announcement/",
+    "type": "official",
+    "publishedAt": "2026-03-16"
+  },
+  {
+    "label": "Microsoft Sales agent: save-outlook-activities-crm",
+    "url": "https://github.com/MicrosoftDocs/microsoft-salescopilot-docs/blob/c0d4450fde4cc94d8a3711b5734cf09a7621c51a/articles/save-outlook-activities-crm.md",
+    "type": "official",
+    "publishedAt": "2026-06-04"
+  },
+  {
+    "label": "Microsoft Sales agent: use-sales-copilot-app-during-meeting",
+    "url": "https://github.com/MicrosoftDocs/microsoft-salescopilot-docs/blob/c0d4450fde4cc94d8a3711b5734cf09a7621c51a/articles/use-sales-copilot-app-during-meeting.md",
+    "type": "official",
+    "publishedAt": "2026-06-04"
+  },
+  {
+    "label": "OpenAI: Codex for every role, tool and workflow",
+    "url": "https://openai.com/index/codex-for-every-role-tool-workflow/",
+    "type": "official",
+    "publishedAt": "2026-06-02"
+  },
+  {
+    "label": "Microsoft Sales agent: connect-contact",
+    "url": "https://github.com/MicrosoftDocs/microsoft-salescopilot-docs/blob/c0d4450fde4cc94d8a3711b5734cf09a7621c51a/articles/connect-contact.md",
+    "type": "official",
+    "publishedAt": "2026-06-04"
+  },
+  {
+    "label": "Microsoft Sales agent: save-additional-details-outlook",
+    "url": "https://github.com/MicrosoftDocs/microsoft-salescopilot-docs/blob/c0d4450fde4cc94d8a3711b5734cf09a7621c51a/articles/save-additional-details-outlook.md",
+    "type": "official",
+    "publishedAt": "2026-06-04"
+  },
+  {
+    "label": "RFC9110: HTTP conditional requests",
+    "url": "https://www.rfc-editor.org/rfc/rfc9110.html",
+    "type": "official"
+  },
+  {
+    "label": "Anthropic: Developing a computer use model",
+    "url": "https://www.anthropic.com/research/developing-computer-use",
+    "type": "official",
+    "publishedAt": "2024-10-22"
+  },
+  {
+    "label": "AWS: WorkSpaces for AI agents GA",
+    "url": "https://aws.amazon.com/about-aws/whats-new/2026/06/amazon-workspaces-ai/",
+    "type": "official",
+    "publishedAt": "2026-06-30"
+  },
+  {
+    "label": "Microsoft: Windows 365 for Agents public preview",
+    "url": "https://techcommunity.microsoft.com/blog/windows-itpro-blog/windows-365-for-agents-now-in-public-preview-run-ai-agents-securely-at-scale/4513479",
+    "type": "official",
+    "publishedAt": "2026-05-01"
+  },
+  {
+    "label": "Microsoft: Windows 365 for Agents architecture",
+    "url": "https://blogs.windows.com/windowsexperience/2026/01/22/windows-365-for-agents-the-cloud-pcs-next-chapter/",
+    "type": "official",
+    "publishedAt": "2026-01-22"
+  },
+  {
+    "label": "Microsoft: Copilot Studio computer use GA",
+    "url": "https://techcommunity.microsoft.com/blog/copilot-studio-blog/computer-using-agents-in-microsoft-copilot-studio-are-now-generally-available/4519427",
+    "type": "official",
+    "publishedAt": "2026-05-13"
+  },
+  {
+    "label": "OSWorld 2.0 version 1",
+    "url": "https://arxiv.org/abs/2606.29537v1",
+    "type": "paper",
+    "publishedAt": "2026-06-28"
   },
   {
     "label": "OpenAI Agents SDK tracing",
@@ -147,6 +973,338 @@
     "url": "https://arxiv.org/abs/2503.22674v1",
     "type": "paper",
     "publishedAt": "2025-03-28"
+  },
+  {
+    "label": "OpenAI: Introducing Workspace Agents in ChatGPT",
+    "url": "https://openai.com/index/introducing-workspace-agents-in-chatgpt/",
+    "type": "official",
+    "publishedAt": "2026-04-22"
+  },
+  {
+    "label": "CLEO: When to Hand Off, When to Work Together (v1)",
+    "url": "https://arxiv.org/html/2603.02050v1",
+    "type": "paper",
+    "publishedAt": "2026-03-02"
+  },
+  {
+    "label": "Magentic-UI: Towards Human-in-the-loop Agentic Systems (v1)",
+    "url": "https://arxiv.org/abs/2507.22358v1",
+    "type": "paper",
+    "publishedAt": "2025-07-30"
+  },
+  {
+    "label": "Pista: Auditing and Controlling AI Agent Actions in Spreadsheets (v1)",
+    "url": "https://arxiv.org/html/2604.20070v1",
+    "type": "paper",
+    "publishedAt": "2026-04-22"
+  },
+  {
+    "label": "Collaborative Human-Agent Protocol (CHAP), v1",
+    "url": "https://arxiv.org/html/2606.09751v1",
+    "type": "paper",
+    "publishedAt": "2026-06-08"
+  },
+  {
+    "label": "AWS: AgentCore Policy and Evaluations preview announcement",
+    "url": "https://aws.amazon.com/about-aws/whats-new/2025/12/amazon-bedrock-agentcore-policy-evaluations-preview/",
+    "type": "official",
+    "publishedAt": "2025-12-02"
+  },
+  {
+    "label": "Reflexion: Language Agents with Verbal Reinforcement Learning (v4)",
+    "url": "https://arxiv.org/abs/2303.11366v4",
+    "type": "paper",
+    "publishedAt": "2023-10-10"
+  },
+  {
+    "label": "TypeSafe: Introducing System One Models & Jev",
+    "url": "https://typesafe.ai/blog/introducing-system-one-models-and-jev",
+    "type": "official",
+    "publishedAt": "2026-09-15"
+  },
+  {
+    "label": "BERT",
+    "url": "https://arxiv.org/abs/1810.04805v1",
+    "type": "paper",
+    "publishedAt": "2018-10-11"
+  },
+  {
+    "label": "Benchmarking Zero-shot Text Classification",
+    "url": "https://aclanthology.org/D19-1404/",
+    "type": "paper"
+  },
+  {
+    "label": "OpenAI: Introducing Structured Outputs in the API",
+    "url": "https://openai.com/index/introducing-structured-outputs-in-the-api/",
+    "type": "official",
+    "publishedAt": "2024-08-06"
+  },
+  {
+    "label": "typesafe-sdk-python: src/typesafe_sdk/_schemas/models.py",
+    "url": "https://github.com/typesafe-ai/typesafe-sdk-python/blob/0ffd094c72ed9445223060b24ffd7a56aa781fb4/src/typesafe_sdk/_schemas/models.py",
+    "type": "official"
+  },
+  {
+    "label": "typesafe-sdk-python: src/typesafe_sdk/_core/question_types.py",
+    "url": "https://github.com/typesafe-ai/typesafe-sdk-python/blob/0ffd094c72ed9445223060b24ffd7a56aa781fb4/src/typesafe_sdk/_core/question_types.py",
+    "type": "official"
+  },
+  {
+    "label": "system-one-adapter-python: src/system_one_adapter/_utils/confidence_metrics.py",
+    "url": "https://github.com/typesafe-ai/system-one-adapter-python/blob/adffc2eab300a4fa3c0e92252d4ffd6ceaa53700/src/system_one_adapter/_utils/confidence_metrics.py",
+    "type": "official"
+  },
+  {
+    "label": "On Calibration of Modern Neural Networks",
+    "url": "https://arxiv.org/abs/1706.04599v1",
+    "type": "paper",
+    "publishedAt": "2017-06-14"
+  },
+  {
+    "label": "skills: skills/typesafe-ai/SKILL.md",
+    "url": "https://github.com/typesafe-ai/skills/blob/65a39f393687675ce170e6094757de20370365b9/skills/typesafe-ai/SKILL.md",
+    "type": "official"
+  },
+  {
+    "label": "typesafe-sdk-python: src/typesafe_sdk/_core/client/sync/client.py",
+    "url": "https://github.com/typesafe-ai/typesafe-sdk-python/blob/0ffd094c72ed9445223060b24ffd7a56aa781fb4/src/typesafe_sdk/_core/client/sync/client.py",
+    "type": "official"
+  },
+  {
+    "label": "system-one-adapter-python: README.md",
+    "url": "https://github.com/typesafe-ai/system-one-adapter-python/blob/adffc2eab300a4fa3c0e92252d4ffd6ceaa53700/README.md",
+    "type": "official"
+  },
+  {
+    "label": "Selective Classification for Deep Neural Networks",
+    "url": "https://arxiv.org/abs/1705.08500v1",
+    "type": "paper",
+    "publishedAt": "2017-05-23"
+  },
+  {
+    "label": "UCP core concepts",
+    "url": "https://ucp.dev/documentation/core-concepts/",
+    "type": "official"
+  },
+  {
+    "label": "UCP order",
+    "url": "https://ucp.dev/latest/specification/shopping/order/",
+    "type": "official"
+  },
+  {
+    "label": "AP2 v0.2 specification",
+    "url": "https://github.com/google-agentic-commerce/AP2/blob/main/docs/ap2/specification.md",
+    "type": "official"
+  },
+  {
+    "label": "AP2 agent authorization",
+    "url": "https://github.com/google-agentic-commerce/AP2/blob/main/docs/ap2/agent_authorization.md",
+    "type": "official"
+  },
+  {
+    "label": "AP2 checkout mandate",
+    "url": "https://github.com/google-agentic-commerce/AP2/blob/main/docs/ap2/checkout_mandate.md",
+    "type": "official"
+  },
+  {
+    "label": "AP2 payment mandate",
+    "url": "https://github.com/google-agentic-commerce/AP2/blob/main/docs/ap2/payment_mandate.md",
+    "type": "official"
+  },
+  {
+    "label": "AP2 flow examples",
+    "url": "https://github.com/google-agentic-commerce/AP2/blob/main/docs/ap2/flows.md",
+    "type": "official"
+  },
+  {
+    "label": "ACP architecture",
+    "url": "https://www.agenticcommerce.dev/docs/concepts/architecture",
+    "type": "official"
+  },
+  {
+    "label": "ACP capability negotiation",
+    "url": "https://www.agenticcommerce.dev/docs/concepts/capability-negotiation",
+    "type": "official"
+  },
+  {
+    "label": "ACP lifecycle",
+    "url": "https://www.agenticcommerce.dev/docs/concepts/lifecycle",
+    "type": "official"
+  },
+  {
+    "label": "ACP checkout reference",
+    "url": "https://www.agenticcommerce.dev/docs/reference/checkout",
+    "type": "official"
+  },
+  {
+    "label": "ACP webhooks",
+    "url": "https://www.agenticcommerce.dev/docs/reference/webhooks",
+    "type": "official"
+  },
+  {
+    "label": "Google UCP launch",
+    "url": "https://blog.google/products/ads-commerce/agentic-commerce-ai-tools-protocol-retailers-platforms/",
+    "type": "official"
+  },
+  {
+    "label": "Stripe shared payment tokens",
+    "url": "https://docs.stripe.com/agentic-commerce/concepts/shared-payment-tokens.md?agent-seller=agent",
+    "type": "official"
+  },
+  {
+    "label": "Anthropic: Claude discovers a novel enzyme system",
+    "url": "https://www.anthropic.com/news/claude-discovers-novel-enzyme-system",
+    "type": "official"
+  },
+  {
+    "label": "Accelerating scientific discovery with Co-Scientist",
+    "url": "https://www.nature.com/articles/s41586-026-10644-y",
+    "type": "paper"
+  },
+  {
+    "label": "Autonomous chemical research with large language models",
+    "url": "https://www.nature.com/articles/s41586-023-06792-0",
+    "type": "paper"
+  },
+  {
+    "label": "Augmenting large language models with chemistry tools",
+    "url": "https://www.nature.com/articles/s42256-024-00832-8",
+    "type": "paper"
+  },
+  {
+    "label": "The AI Scientist-v2: Workshop-Level Automated Scientific Discovery via Agentic Tree Search",
+    "url": "https://arxiv.org/abs/2504.08066",
+    "type": "paper"
+  },
+  {
+    "label": "LAB-Bench: Measuring Capabilities of Language Models for Biology Research",
+    "url": "https://arxiv.org/abs/2407.10362",
+    "type": "paper"
+  },
+  {
+    "label": "ScienceAgentBench",
+    "url": "https://arxiv.org/abs/2410.05080",
+    "type": "paper"
+  },
+  {
+    "label": "BixBench",
+    "url": "https://arxiv.org/abs/2503.00096",
+    "type": "paper"
+  },
+  {
+    "label": "PaperBench",
+    "url": "https://arxiv.org/abs/2504.01848",
+    "type": "paper"
+  },
+  {
+    "label": "Google infrastructure security",
+    "url": "https://cloud.google.com/blog/topics/systems/using-ai-agents-to-secure-google-infrastructure/",
+    "type": "official"
+  },
+  {
+    "label": "CodeMender",
+    "url": "https://deepmind.google/blog/introducing-codemender-an-ai-agent-for-code-security/",
+    "type": "official"
+  },
+  {
+    "label": "Mozilla maintainer report",
+    "url": "https://blog.mozilla.org/en/firefox/hardening-firefox-anthropic-red-team/",
+    "type": "official"
+  },
+  {
+    "label": "GitHub autofix docs",
+    "url": "https://docs.github.com/en/enterprise-cloud%40latest/code-security/concepts/code-scanning/autofix-for-code-scanning",
+    "type": "official"
+  },
+  {
+    "label": "GitHub agentic autofix preview",
+    "url": "https://github.blog/changelog/2026-07-10-agentic-autofix-for-code-scanning-alerts-in-public-preview/",
+    "type": "official"
+  },
+  {
+    "label": "PatchBench",
+    "url": "https://arxiv.org/abs/2609.04075",
+    "type": "paper"
+  },
+  {
+    "label": "CyberGymE2E",
+    "url": "https://arxiv.org/abs/2606.04460",
+    "type": "paper"
+  },
+  {
+    "label": "DARPA AIxCC results",
+    "url": "https://www.darpa.mil/news/2025/aixcc-results",
+    "type": "official"
+  },
+  {
+    "label": "Apple Foundation Models framework",
+    "url": "https://developer.apple.com/foundation-models-framework/",
+    "type": "official"
+  },
+  {
+    "label": "Apple third-generation foundation models",
+    "url": "https://machinelearning.apple.com/research/introducing-third-generation-of-apple-foundation-models",
+    "type": "official"
+  },
+  {
+    "label": "Apple generation and availability",
+    "url": "https://developer.apple.com/documentation/foundationmodels/generating-content-and-performing-tasks-with-foundation-models",
+    "type": "official"
+  },
+  {
+    "label": "Apple language support",
+    "url": "https://developer.apple.com/documentation/foundationmodels/supporting-languages-and-locales-with-foundation-models",
+    "type": "official"
+  },
+  {
+    "label": "Apple guided generation",
+    "url": "https://developer.apple.com/documentation/foundationmodels/generating-swift-data-structures-with-guided-generation",
+    "type": "official"
+  },
+  {
+    "label": "Apple tool calling",
+    "url": "https://developer.apple.com/documentation/foundationmodels/expanding-generation-with-tool-calling",
+    "type": "official"
+  },
+  {
+    "label": "WWDC26 Evaluations",
+    "url": "https://developer.apple.com/videos/play/wwdc2026/298/",
+    "type": "official"
+  },
+  {
+    "label": "WWDC26 profiling",
+    "url": "https://developer.apple.com/videos/play/wwdc2026/243/",
+    "type": "official"
+  },
+  {
+    "label": "ML Kit GenAI overview",
+    "url": "https://developers.google.com/ml-kit/genai",
+    "type": "official"
+  },
+  {
+    "label": "ML Kit Prompt API",
+    "url": "https://developers.google.com/ml-kit/genai/prompt/android",
+    "type": "official"
+  },
+  {
+    "label": "ML Kit Summarization",
+    "url": "https://developers.google.com/ml-kit/genai/summarization/android",
+    "type": "official"
+  },
+  {
+    "label": "ML Kit Prompt evaluation",
+    "url": "https://developers.google.com/ml-kit/genai/prompt/android/evaluate-prompt",
+    "type": "official"
+  },
+  {
+    "label": "ML Kit Prompt setup",
+    "url": "https://developers.google.com/ml-kit/genai/prompt/android/get-started",
+    "type": "official"
+  },
+  {
+    "label": "ML Kit Structured Output",
+    "url": "https://developers.google.com/ml-kit/genai/prompt/android/structured-output",
+    "type": "official"
   },
   {
     "label": "Kim et al., Capable language models can outgrow the benefits of collaboration",
@@ -227,5 +1385,120 @@
     "label": "When Do Multi-Agent Systems Help? An Information Bottleneck Perspective, v1",
     "url": "https://arxiv.org/html/2607.16133v1",
     "type": "paper"
+  },
+  {
+    "label": "Horvitz, Principles of Mixed-Initiative User Interfaces (CHI 1999)",
+    "url": "https://www.microsoft.com/en-us/research/wp-content/uploads/2016/11/chi99horvitz.pdf",
+    "type": "paper"
+  },
+  {
+    "label": "π-Bench: Evaluating Proactive Personal Assistant Agents in Long-Horizon Workflows, v1",
+    "url": "https://arxiv.org/html/2605.14678v1",
+    "type": "paper"
+  },
+  {
+    "label": "Cognitive Architectures for Language Agents (CoALA), v3",
+    "url": "https://arxiv.org/html/2309.02427v3",
+    "type": "paper"
+  },
+  {
+    "label": "MemGPT: Towards LLMs as Operating Systems, v2",
+    "url": "https://arxiv.org/abs/2310.08560v2",
+    "type": "paper"
+  },
+  {
+    "label": "LongMemEval: Benchmarking Chat Assistants on Long-Term Interactive Memory, v2",
+    "url": "https://arxiv.org/html/2410.10813v2",
+    "type": "paper"
+  },
+  {
+    "label": "Know Me, Respond to Me: Benchmarking LLMs for Dynamic User Profiling and Personalized Responses at Scale (PersonaMem), v1",
+    "url": "https://arxiv.org/html/2504.14225v1",
+    "type": "paper"
+  },
+  {
+    "label": "Memorizing Who, Knowing How: Benchmarking Personal and Procedural Memory for Persistent Assistants (PraxisMemBench), v2",
+    "url": "https://arxiv.org/html/2610.20022v2",
+    "type": "paper"
+  },
+  {
+    "label": "Intelligent AI Delegation, v1",
+    "url": "https://arxiv.org/html/2602.11865v1",
+    "type": "paper"
+  },
+  {
+    "label": "Agent Toolkit expansion",
+    "url": "https://blogs.nvidia.com/blog/enterprise-platforms-agent-toolkit/",
+    "type": "official"
+  },
+  {
+    "label": "NVIDIA Kumo overview",
+    "url": "https://docs.nvidia.com/sdgm/about-nvidia-kumo/overview",
+    "type": "official"
+  },
+  {
+    "label": "Table Semantics",
+    "url": "https://nvidia.github.io/structured-data-models/tensor.html",
+    "type": "official"
+  },
+  {
+    "label": "Kumo Tabular model card",
+    "url": "https://huggingface.co/nvidia/Kumo-Tabular",
+    "type": "official"
+  },
+  {
+    "label": "Kumo Relational model card",
+    "url": "https://huggingface.co/nvidia/Kumo-Relational",
+    "type": "official"
+  },
+  {
+    "label": "Kumo Relational technical announcement",
+    "url": "https://huggingface.co/blog/nvidia/kumo-relational",
+    "type": "official"
+  },
+  {
+    "label": "KumoRFM-2 paper v1",
+    "url": "https://arxiv.org/html/2604.12596v1",
+    "type": "paper"
+  },
+  {
+    "label": "TabArena",
+    "url": "https://arxiv.org/abs/2506.16791",
+    "type": "paper"
+  },
+  {
+    "label": "TabReliBench v1",
+    "url": "https://arxiv.org/html/2610.13654v1",
+    "type": "paper"
+  },
+  {
+    "label": "Point-in-time joins",
+    "url": "https://docs.feast.dev/getting-started/concepts/point-in-time-joins",
+    "type": "official"
+  },
+  {
+    "label": "Retrieval-Augmented Generation",
+    "url": "https://arxiv.org/abs/2005.11401",
+    "type": "paper"
+  },
+  {
+    "label": "Time and End-Time Columns",
+    "url": "https://docs.nvidia.com/sdgm/kumo-relational/user-guide/prepare-data/time-columns",
+    "type": "official"
+  },
+  {
+    "label": "Prediction Results",
+    "url": "https://docs.nvidia.com/sdgm/kumo-relational/user-guide/work-with-prediction-results/prediction-results",
+    "type": "official"
+  },
+  {
+    "label": "Kumo Engine: Predict a Yes or No Outcome on Linux",
+    "url": "https://docs.nvidia.com/sdgm/kumo-engine/1.0.0/user-code-guide/code-examples/linux-deployment/binary-classification",
+    "type": "official"
+  },
+  {
+    "label": "Google Research: Accelerating scientific breakthroughs with an AI co-scientist",
+    "url": "https://research.google/blog/accelerating-scientific-breakthroughs-with-an-ai-co-scientist/",
+    "type": "official"
   }
 ]
