@@ -5,8 +5,16 @@
     <link>https://research.notelligent.app/</link>
     <description>LLM、生成AI、AIエージェントを業務に導入する際の設計、評価、承認、運用の判断を、一次情報と論文から整理するリサーチサイト。</description>
     <language>ja</language>
-    <lastBuildDate>Sat, 31 Oct 2026 04:04:19 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 02:51:45 GMT</lastBuildDate>
     <atom:link href="https://research.notelligent.app/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>あけましておめでとうございます。AIに仕事を任せた2026年を振り返る</title>
+      <link>https://research.notelligent.app/2027-01-01-happy-new-year-2026-in-review.html</link>
+      <guid isPermaLink="true">https://research.notelligent.app/2027-01-01-happy-new-year-2026-in-review.html</guid>
+      
+      <description>声を止めたら、予約の変更も止まったか。2026年に公開した31本から、音声予約、文章の推敲、コードのテストを振り返り、AIの仕事をどこで確かめるかを考えます。</description>
+      <category>AI Agents</category>
+    </item>
     <item>
       <title>社内資料を探すAIに、顧客や注文の記録から予測する道具を足す</title>
       <link>https://research.notelligent.app/2026-10-28-structured-business-data-and-predictive-agents.html</link>
@@ -157,14 +165,6 @@
       <guid isPermaLink="true">https://research.notelligent.app/2026-04-08-agent-memory-shifts-to-layered-systems.html</guid>
       
       <description>AIエージェントのメモリ設計を、RAGによる検索だけでなく更新、適用、忘却から分析。LangGraph、Letta、MemGPT、LongMemEvalを比較し、古い希望や共有更新の競合を扱う条件を説明する。</description>
-      <category>AI Agents</category>
-    </item>
-    <item>
-      <title>音声AIの予約変更を、通話の最後まで比べる：訂正・割り込み・保存・引き継ぎ</title>
-      <link>https://research.notelligent.app/2026-04-06-voice-agents-become-operational-systems.html</link>
-      <guid isPermaLink="true">https://research.notelligent.app/2026-04-06-voice-agents-become-operational-systems.html</guid>
-      
-      <description>音声AIの訂正と割り込みを、実際の予約結果まで追う。音声直接型と分割型、電話接続、再開、人への引き継ぎ、実音声の試験を分析。</description>
       <category>AI Agents</category>
     </item>
   </channel>
