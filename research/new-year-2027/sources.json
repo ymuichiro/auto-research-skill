@@ -1,0 +1,231 @@
+[
+  {
+    "label": "Anthropic: Demystifying Evals for AI Agents",
+    "url": "https://www.anthropic.com/engineering/demystifying-evals-for-ai-agents",
+    "type": "official",
+    "publishedAt": "2026-01-09"
+  },
+  {
+    "label": "tau-bench: A Benchmark for Tool-Agent-User Interaction in Real-World Domains",
+    "url": "https://arxiv.org/html/2406.12045v1",
+    "type": "paper",
+    "publishedAt": "2024-06-17"
+  },
+  {
+    "label": "Anthropic: Building Effective Agents",
+    "url": "https://www.anthropic.com/engineering/building-effective-agents",
+    "type": "official",
+    "publishedAt": "2024-12-19"
+  },
+  {
+    "label": "Anthropic: How we built our multi-agent research system",
+    "url": "https://www.anthropic.com/engineering/multi-agent-research-system",
+    "type": "official"
+  },
+  {
+    "label": "OpenAI: next-generation audio models",
+    "url": "https://openai.com/index/introducing-our-next-generation-audio-models/",
+    "type": "official",
+    "publishedAt": "2025-03-20"
+  },
+  {
+    "label": "OpenAI: gpt-realtime and production Realtime API updates",
+    "url": "https://openai.com/index/introducing-gpt-realtime/",
+    "type": "official",
+    "publishedAt": "2025-08-28"
+  },
+  {
+    "label": "Google: Gemini 3.1 Flash Live",
+    "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-3-1-flash-live/",
+    "type": "official",
+    "publishedAt": "2026-03-26"
+  },
+  {
+    "label": "Microsoft: Voice Live overview, April 6 snapshot",
+    "url": "https://github.com/MicrosoftDocs/azure-ai-docs/blob/70ac2961db604c2fb30995d0ce5e6b8cdc47920c/articles/ai-services/speech-service/voice-live.md",
+    "type": "official",
+    "publishedAt": "2026-04-06"
+  },
+  {
+    "label": "Google GenAI SDK: Live events and session state, April 6 snapshot",
+    "url": "https://github.com/googleapis/python-genai/blob/cc4d0b919c06436bfebd0d7dc1217826f22a36b7/google/genai/types.py",
+    "type": "official",
+    "publishedAt": "2026-04-06"
+  },
+  {
+    "label": "Microsoft: Voice Live function calling, April 6 snapshot",
+    "url": "https://github.com/MicrosoftDocs/azure-ai-docs/blob/70ac2961db604c2fb30995d0ce5e6b8cdc47920c/articles/ai-services/speech-service/how-to-voice-live-function-calling.md",
+    "type": "official",
+    "publishedAt": "2026-04-06"
+  },
+  {
+    "label": "AWS: Connect generative TTS voices and regions",
+    "url": "https://aws.amazon.com/about-aws/whats-new/2026/03/amazon-connect-adds-generative-text-to-speech-voices/",
+    "type": "official",
+    "publishedAt": "2026-03-17"
+  },
+  {
+    "label": "AWS: Connect speech-to-speech London region and voices",
+    "url": "https://aws.amazon.com/about-aws/whats-new/2026/03/amazon-connect-london-europe-region/",
+    "type": "official",
+    "publishedAt": "2026-03-18"
+  },
+  {
+    "label": "AWS: Connect APIs to test and simulate voice interactions",
+    "url": "https://aws.amazon.com/about-aws/whats-new/2026/02/amazon-connect-provides-apis-test-simulate-voice-interactions/",
+    "type": "official",
+    "publishedAt": "2026-02-02"
+  },
+  {
+    "label": "AWS: AgentCore Evaluations generally available",
+    "url": "https://aws.amazon.com/about-aws/whats-new/2026/03/agentcore-evaluations-generally-available/",
+    "type": "official",
+    "publishedAt": "2026-03-31"
+  },
+  {
+    "label": "OpenAI Agents SDK tracing",
+    "url": "https://github.com/openai/openai-agents-python/blob/08859339ee3a7cd6529e9a86f85a1be2d6dc4a6c/docs/tracing.md",
+    "type": "official",
+    "publishedAt": "2026-07-11"
+  },
+  {
+    "label": "Google ADK evaluation criteria",
+    "url": "https://github.com/google/adk-docs/blob/508e742f84ac0a07b318b12a56bd7b8d2805ac52/docs/evaluate/criteria.md",
+    "type": "official",
+    "publishedAt": "2026-07-10"
+  },
+  {
+    "label": "Google ADK trajectory evaluator implementation",
+    "url": "https://github.com/google/adk-python/blob/57e1ba66ee5f762e22cf5aa727f10fea3485a572/src/google/adk/evaluation/trajectory_evaluator.py",
+    "type": "official",
+    "publishedAt": "2026-07-11"
+  },
+  {
+    "label": "AWS AgentCore evaluation client",
+    "url": "https://github.com/aws/bedrock-agentcore-sdk-python/blob/738eb0fe8a49a737e18103f583967ba2f39b6d57/src/bedrock_agentcore/evaluation/client.py",
+    "type": "official",
+    "publishedAt": "2026-07-10"
+  },
+  {
+    "label": "ClarifyGPT",
+    "url": "https://arxiv.org/abs/2310.10996v1",
+    "type": "paper",
+    "publishedAt": "2023-10-17"
+  },
+  {
+    "label": "AI Chains",
+    "url": "https://arxiv.org/abs/2110.01691v1",
+    "type": "paper",
+    "publishedAt": "2021-10-04"
+  },
+  {
+    "label": "PromptChainer",
+    "url": "https://arxiv.org/abs/2203.06566v1",
+    "type": "paper",
+    "publishedAt": "2022-03-13"
+  },
+  {
+    "label": "TiCoder",
+    "url": "https://arxiv.org/abs/2404.10100v1",
+    "type": "paper",
+    "publishedAt": "2024-04-15"
+  },
+  {
+    "label": "Proactive Agents for Multi-Turn Text-to-Image Generation",
+    "url": "https://arxiv.org/abs/2412.06771v1",
+    "type": "paper",
+    "publishedAt": "2024-12-09"
+  },
+  {
+    "label": "LLMs Get Lost In Multi-Turn Conversation",
+    "url": "https://arxiv.org/abs/2505.06120v1",
+    "type": "paper",
+    "publishedAt": "2025-05-09"
+  },
+  {
+    "label": "QuestBench",
+    "url": "https://arxiv.org/abs/2503.22674v1",
+    "type": "paper",
+    "publishedAt": "2025-03-28"
+  },
+  {
+    "label": "Kim et al., Capable language models can outgrow the benefits of collaboration",
+    "url": "https://www.nature.com/articles/s42256-026-01268-y",
+    "type": "paper"
+  },
+  {
+    "label": "AgentCoder: Multi-Agent Code Generation with Effective Testing and Self-optimisation, v3",
+    "url": "https://arxiv.org/html/2312.13010v3",
+    "type": "paper"
+  },
+  {
+    "label": "Mixture-of-Agents Enhances Large Language Model Capabilities, v1",
+    "url": "https://arxiv.org/html/2406.04692v1",
+    "type": "paper"
+  },
+  {
+    "label": "Multi-agent AI systems outperform human teams in creativity, v1",
+    "url": "https://arxiv.org/html/2605.17885v1",
+    "type": "paper"
+  },
+  {
+    "label": "Accelerating scientific discovery with Co-Scientist, v2",
+    "url": "https://arxiv.org/abs/2502.18864v2",
+    "type": "paper"
+  },
+  {
+    "label": "Improving Factuality and Reasoning in Language Models through Multiagent Debate",
+    "url": "https://arxiv.org/abs/2305.14325",
+    "type": "paper"
+  },
+  {
+    "label": "Debate or Vote: Which Yields Better Decisions in Multi-Agent Large Language Models?",
+    "url": "https://arxiv.org/abs/2508.17536",
+    "type": "paper"
+  },
+  {
+    "label": "Voting or Consensus? Decision-Making in Multi-Agent Debate",
+    "url": "https://arxiv.org/abs/2502.19130",
+    "type": "paper"
+  },
+  {
+    "label": "Self-Consistency Improves Chain of Thought Reasoning in Language Models",
+    "url": "https://arxiv.org/abs/2203.11171",
+    "type": "paper"
+  },
+  {
+    "label": "Why Do Multi-Agent LLM Systems Fail?",
+    "url": "https://arxiv.org/abs/2503.13657",
+    "type": "paper"
+  },
+  {
+    "label": "AI Agents That Matter",
+    "url": "https://arxiv.org/abs/2407.01502",
+    "type": "paper"
+  },
+  {
+    "label": "Effective Strategies for Asynchronous Software Engineering Agents, v2",
+    "url": "https://arxiv.org/html/2603.21489v2",
+    "type": "paper"
+  },
+  {
+    "label": "Optimizing Sequential Multi-Step Tasks with Parallel LLM Agents, v1",
+    "url": "https://arxiv.org/html/2507.08944v1",
+    "type": "paper"
+  },
+  {
+    "label": "Agent S2: A Compositional Generalist-Specialist Framework for Computer Use Agents, v1",
+    "url": "https://arxiv.org/html/2504.00906v1",
+    "type": "paper"
+  },
+  {
+    "label": "Rethinking the Value of Multi-Agent Workflow: A Strong Single Agent Baseline, v1",
+    "url": "https://arxiv.org/html/2601.12307v1",
+    "type": "paper"
+  },
+  {
+    "label": "When Do Multi-Agent Systems Help? An Information Bottleneck Perspective, v1",
+    "url": "https://arxiv.org/html/2607.16133v1",
+    "type": "paper"
+  }
+]
