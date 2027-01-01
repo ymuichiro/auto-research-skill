@@ -32,6 +32,7 @@ When updating an existing article, also read that article's `meta.json`, `body.j
 4. Start broad to map the topic, then narrow to official documentation and papers for anything that will appear in the public article.
 5. Build a research inventory of at least 20 primary-source URLs before publishing a new article or substantially rewriting an existing one.
 6. Write an argument map before choosing sections: one central question, one thesis, the claims needed to establish it, the strongest evidence and concrete case for each claim, the author's interpretation, and credible limits or counterevidence.
+   - When the user asks for an overview of a period, first define the dates and the full set of material under review. Map the main themes over time and check for gaps or overrepresentation before choosing examples. Let the thesis describe the overall pattern without forcing every theme into one lesson.
 7. Remove sources and topics that do not advance the argument. The research inventory is not a requirement to mention every source in public copy.
 8. For retrospective or backfilled articles, use only sources that were publicly available on or before the article date.
 9. Write or revise all three article files together:
@@ -86,7 +87,8 @@ Apply `write-concrete-coherent-prose` before the final language cleanup. Read ea
 - Identify the actor, action, object, and criterion for judging the outcome. Where a familiar word hides a detail the evidence supplies, restore it. For example, make “確認する” / “check” specific with “予約を保存する前に利用者が料金に同意したか確かめる” / “check whether the customer accepted the fee before the booking was saved.” Repeat precise terms as needed. Avoid word bans, frequency limits, and rotating synonyms.
 - Let the evidence shape each section and the strength of the claim guide each sentence ending. If several sections follow the same pattern, keep the comparisons, explanations, or results that advance the argument and cut redundant questions and summaries.
 - Make hypothetical examples clear from the outset through natural phrasing such as “仮に…” or “Suppose…”. Explain the documented mechanism each illustrates. Describe a study’s task, measurements, and relevant limits where you draw the inference. Keep captions focused on what the figure shows and remove repeated disclaimers.
-- For a retrospective spanning several periods, compare earlier and later cases. What becomes clear only when they are read together? Close by showing how that finding changes a decision in a specific case.
+- For a broad retrospective, summarize in your own words what changed across themes and where their paths differed. Use representative cases to support that account. Check that the opening, balance of coverage, and conclusion deliver the scope promised by each edition’s title.
+- For a focused retrospective spanning several periods, compare earlier and later cases. What becomes clear only when they are read together? Close by showing how that finding changes a decision in a specific case.
 - Preserve the author’s reasoned judgment. Never invent anyone’s intentions, experiences, reactions, or plans to give the piece a personal voice.
 
 ## Title Rules
