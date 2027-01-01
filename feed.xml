@@ -5,14 +5,14 @@
     <link>https://research.notelligent.app/</link>
     <description>LLM、生成AI、AIエージェントを業務に導入する際の設計、評価、承認、運用の判断を、一次情報と論文から整理するリサーチサイト。</description>
     <language>ja</language>
-    <lastBuildDate>Fri, 01 Jan 2027 02:51:45 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 03:19:58 GMT</lastBuildDate>
     <atom:link href="https://research.notelligent.app/feed.xml" rel="self" type="application/rss+xml"/>
     <item>
       <title>あけましておめでとうございます。AIに仕事を任せた2026年を振り返る</title>
       <link>https://research.notelligent.app/2027-01-01-happy-new-year-2026-in-review.html</link>
       <guid isPermaLink="true">https://research.notelligent.app/2027-01-01-happy-new-year-2026-in-review.html</guid>
       
-      <description>声を止めたら、予約の変更も止まったか。2026年に公開した31本から、音声予約、文章の推敲、コードのテストを振り返り、AIの仕事をどこで確かめるかを考えます。</description>
+      <description>4月に知りたかったのは「結局、何日に予約されたか」。7月には「料金を聞いてから断れたか」が問題になりました。2026年の31本を読み返し、予約変更、推敲、テスト、翌朝の引き継ぎを振り返ります。</description>
       <category>AI Agents</category>
     </item>
     <item>
