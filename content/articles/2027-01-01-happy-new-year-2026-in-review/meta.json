@@ -1,0 +1,33 @@
+{
+  "slug": "happy-new-year-2026-in-review",
+  "date": "2027-01-01",
+  "titleJa": "あけましておめでとうございます。AIに仕事を任せた2026年を振り返る",
+  "titleEn": "Happy New Year! A look back at the work we gave AI in 2026",
+  "summaryJa": "声を止めたら、予約の変更も止まったか。2026年に公開した31本から、音声予約、文章の推敲、コードのテストを振り返り、AIの仕事をどこで確かめるかを考えます。",
+  "summaryEn": "When the voice stopped, did the booking change stop too? Highlights from our 31 articles in 2026 explore when to check an AI agent’s work, from reservations to edits and code tests.",
+  "seoTitleJa": "2026年のAIエージェントを振り返る｜2027年の新年のご挨拶",
+  "seoTitleEn": "Happy New Year 2027! AI agents in 2026 in review",
+  "teaserJa": "「やっぱり別の日に」。AIの声が止まったとき、予約の変更も止まったでしょうか。",
+  "teaserEn": "“Actually, make it another day.” The voice went quiet. Did the booking change stop too?",
+  "category": "AI Agents",
+  "tags": [
+    "AI Agents",
+    "Evaluation",
+    "Voice AI",
+    "Multi-Agent Systems"
+  ],
+  "publishedSources": [
+    {
+      "label": "tau-bench: A Benchmark for Tool-Agent-User Interaction in Real-World Domains",
+      "url": "https://arxiv.org/html/2406.12045v1",
+      "type": "paper",
+      "publishedAt": "2024-06-17"
+    },
+    {
+      "label": "AgentCoder: Multi-Agent Code Generation with Effective Testing and Self-optimisation, v3",
+      "url": "https://arxiv.org/html/2312.13010v3",
+      "type": "paper"
+    }
+  ],
+  "draft": false
+}
